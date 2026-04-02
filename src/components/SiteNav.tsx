@@ -6,10 +6,7 @@ import LinkAnchor from "./LinkAnchor";
 
 const items = [
   { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
-  { href: "/blog", label: "Blog" },
-  { href: "/interactive", label: "Interactive" },
-  { href: "/references", label: "References" },
+  { href: "/news", label: "News Report" },
 ];
 
 export default function SiteNav() {

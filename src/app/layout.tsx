@@ -1,7 +1,7 @@
 "use client";
 
 import "@mantine/core/styles.css";
-import { MantineProvider, createTheme, Container, Paper, Text, Divider } from "@mantine/core";
+import { MantineProvider, createTheme, Container } from "@mantine/core";
 import SiteNav from "@/components/SiteNav";
 
 const theme = createTheme({
@@ -42,22 +42,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <SiteNav />
 
           <Container size="md" py="xl">
-            <Paper
-              p="md"
-              radius="lg"
-              style={{
-                background: "rgba(255,255,255,0.03)",
-                border: "1px solid rgba(255,255,255,0.08)",
-              }}
-            >
-              <Text size="sm" c="dimmed">
-                <b style={{ color: "rgba(255,255,255,0.9)" }}>Note:</b> Rewrite all placeholder text in
-                your own words and verify every citation you include.
-              </Text>
-            </Paper>
-
-            <Divider my="lg" opacity={0.25} />
-
             {children}
           </Container>
         </MantineProvider>
