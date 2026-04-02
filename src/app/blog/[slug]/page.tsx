@@ -2,6 +2,10 @@ import { notFound } from "next/navigation";
 import { Title, Text, Stack, Paper, List, Divider, Badge } from "@mantine/core";
 import { posts } from "@/content/posts";
 
+export function generateStaticParams() {
+  return posts.map((p) => ({ slug: p.slug }));
+}
+
 export default function PostPage({ params }: { params: { slug: string } }) {
   const post = posts.find((p) => p.slug === params.slug);
   if (!post) return notFound();
